@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VOITURE — Trouvez votre prochaine voiture</title>
+    <meta
+      name="description"
+      content="Comparez les voitures par énergie, puissance, autonomie et budget."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="VOITURE, accueil">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32"><path d="M5 20.5h22l-2.2-7.2a3 3 0 0 0-2.9-2.1H10.1a3 3 0 0 0-2.9 2.1L5 20.5Z"/><path d="M7.5 20.5h17" /><circle cx="10" cy="21" r="2.5"/><circle cx="22" cy="21" r="2.5"/></svg>
+        </span>
+        <span>VOITURE</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigation principale">
+        <a class="active" href="#catalogue">Découvrir</a>
+        <a href="#comparateur">Comparer</a>
+        <a href="#guides">Guides</a>
+      </nav>
+
+      <button class="icon-button" type="button" aria-label="Voir les favoris">
+        <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78Z"/></svg>
+      </button>
+      <button class="menu-button" type="button" aria-label="Ouvrir le menu">
+        <span></span><span></span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">LA NOUVELLE MOBILITÉ</p>
+          <h1>La voiture qui vous <em>ressemble.</em></h1>
+          <p class="hero-intro">
+            Comparez les modèles, explorez leurs caractéristiques et trouvez
+            celle qui correspond à votre quotidien.
+          </p>
+        </div>
+
+        <form class="search-bar" id="searchForm">
+          <label class="search-field">
+            <span>Marque ou modèle</span>
+            <input id="searchInput" type="search" placeholder="Ex. Porsche 911" />
+          </label>
+          <label class="search-field search-select">
+            <span>Énergie</span>
+            <select id="energyFilter">
+              <option value="all">Toutes</option>
+              <option value="Essence">Essence</option>
+              <option value="Électrique">Électrique</option>
+              <option value="Hybride">Hybride</option>
+              <option value="Diesel">Diesel</option>
+            </select>
+          </label>
+          <button class="search-button" type="submit" aria-label="Rechercher">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+          </button>
+        </form>
+      </section>
+
+      <section class="catalogue" id="catalogue">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">NOTRE SÉLECTION</p>
+            <h2>Modèles populaires</h2>
+          </div>
+          <div class="section-controls">
+            <span id="resultCount">6 véhicules</span>
+            <button class="round-button" id="prevButton" type="button" aria-label="Précédent">
+              <svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button class="round-button" id="nextButton" type="button" aria-label="Suivant">
+              <svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="car-grid" id="carGrid"></div>
+      </section>
+    </main>
+
+    <dialog class="car-dialog" id="carDialog">
+      <button class="dialog-close" type="button" aria-label="Fermer">×</button>
+      <div id="dialogContent"></div>
+    </dialog>
+
+    <script src="app.js"></script>
+  </body>
+</html>
