@@ -261,6 +261,7 @@ h2 { font-size: 34px; }
 .car-title-row { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
 .car-title-row h3 { margin: 0; font-family: "Manrope", sans-serif; font-size: 17px; }
 .car-title-row span { color: #9a9d95; font-size: 11px; }
+.car-price { margin: 8px 0 0; font-size: 14px; font-weight: 700; }
 .car-specs {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
